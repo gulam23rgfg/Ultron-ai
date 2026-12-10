@@ -1,1 +1,7 @@
 print ultront AI started
+​from google import genai
+​client = genai.Client(api_key='AQ.Ab8RN6LLyDk1gtEw3bwvz1LustfjTUVtxmTnnyJk9f_X9nISdQ_API_KEY')
+​response = client.models.generate_content(
+model='gemini-2.5-flash',
+contents='Hello, Ultron!'
+)
